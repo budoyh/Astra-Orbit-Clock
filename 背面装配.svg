@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3280" height="3500" viewBox="-82 -87.5 164 175" font-family="Microsoft YaHei" text-anchor="middle" fill="#e6eff4">
+<rect x="-82" y="-87.5" width="164" height="175" fill="#0d1623"/>
+<circle r="73" fill="#182839" stroke="#718b9f" stroke-width=".2"/>
+<text text-anchor="middle" transform="scale(0.01)" x="0.00" y="-8071.00" font-size="350" font-weight="bold" fill="#f2f7ff">ASTRA CORE    /    MK III    ·    背面装配   02</text>
+<text text-anchor="middle" transform="scale(0.01)" x="0.00" y="-7702.54" font-size="169" font-weight="bold" fill="#86c6d3">从背面直接看，USB-C 接口向下，勿再次镜像</text>
+<text text-anchor="middle" transform="scale(0.01)" x="-1200.00" y="-2360.22" font-size="117" font-weight="bold" fill="#8be3d8">MIN</text>
+<text text-anchor="middle" transform="scale(0.01)" x="0.00" y="-2360.22" font-size="117" font-weight="bold" fill="#8be3d8">HOUR</text>
+<text text-anchor="middle" transform="scale(0.01)" x="1200.00" y="-2360.22" font-size="117" font-weight="bold" fill="#8be3d8">MODE</text>
+<text text-anchor="middle" transform="scale(0.01)" x="792.00" y="379.24" font-size="86" font-weight="bold" fill="#8be3d8">VT</text>
+<text text-anchor="middle" transform="scale(0.01)" x="1046.00" y="379.24" font-size="86" font-weight="bold" fill="#8be3d8">CK</text>
+<text text-anchor="middle" transform="scale(0.01)" x="1300.00" y="379.24" font-size="86" font-weight="bold" fill="#8be3d8">G</text>
+<text text-anchor="middle" transform="scale(0.01)" x="1554.00" y="379.24" font-size="86" font-weight="bold" fill="#8be3d8">IO</text>
+<text text-anchor="middle" transform="scale(0.01)" x="1808.00" y="379.24" font-size="86" font-weight="bold" fill="#8be3d8">RST</text>
+<text text-anchor="middle" transform="scale(0.01)" x="-1300.00" y="2469.78" font-size="117" font-weight="bold" fill="#8be3d8">CR1220   + UP</text>
+<text text-anchor="middle" transform="scale(0.01)" x="0.00" y="-3960.22" font-size="117" font-weight="bold" fill="#8be3d8">USB-C    /    5 V    ↓</text>
+<circle cx="-33.260" cy="-13.777" r="1.3" fill="#91a6bc"/>
+<circle cx="13.777" cy="-33.260" r="1.3" fill="#91a6bc"/>
+<circle cx="33.260" cy="13.777" r="1.3" fill="#91a6bc"/>
+<circle cx="-13.777" cy="33.260" r="1.3" fill="#91a6bc"/>
+<g id="J1"><title>J1 · SWD 2.54 · PROBE5-P2.54 · 3V3 / SWCLK / GND / SWDIO / RST</title>
+<rect x="-0.825" y="-0.925" width="1.650" height="1.850" transform="translate(7.920 6.000) rotate(0.00)" fill="#9b8ecd"/>
+<rect x="-0.825" y="-0.925" width="1.650" height="1.850" transform="translate(10.460 6.000) rotate(0.00)" fill="#9b8ecd"/>
+<rect x="-0.825" y="-0.925" width="1.650" height="1.850" transform="translate(13.000 6.000) rotate(0.00)" fill="#9b8ecd"/>
+<rect x="-0.825" y="-0.925" width="1.650" height="1.850" transform="translate(15.540 6.000) rotate(0.00)" fill="#9b8ecd"/>
+<rect x="-0.825" y="-0.925" width="1.650" height="1.850" transform="translate(18.080 6.000) rotate(0.00)" fill="#9b8ecd"/>
+<circle cx="7.920" cy="6.000" r="0.226" fill="#ff3653"/>
+</g>
+<g id="J2"><title>J2 · USB4135-GF-A · GCT-USB4135 · GND / VBUS / CC2 / CC1 / VBUS / GND / GND / GND / GND / GND</title>
+<rect x="-0.400" y="-0.600" width="0.800" height="1.200" transform="translate(-2.750 67.830) rotate(0.00)" fill="#9b8ecd"/>
+<rect x="-0.380" y="-0.600" width="0.760" height="1.200" transform="translate(-1.520 67.830) rotate(0.00)" fill="#9b8ecd"/>
+<rect x="-0.350" y="-0.600" width="0.700" height="1.200" transform="translate(-0.500 67.830) rotate(0.00)" fill="#9b8ecd"/>
+<rect x="-0.350" y="-0.600" width="0.700" height="1.200" transform="translate(0.500 67.830) rotate(0.00)" fill="#9b8ecd"/>
+<rect x="-0.380" y="-0.600" width="0.760" height="1.200" transform="translate(1.520 67.830) rotate(0.00)" fill="#9b8ecd"/>
+<rect x="-0.400" y="-0.600" width="0.800" height="1.200" transform="translate(2.750 67.830) rotate(0.00)" fill="#9b8ecd"/>
+<rect x="-0.900" y="-0.675" width="1.800" height="1.350" transform="translate(-5.125 67.830) rotate(0.00)" fill="#9b8ecd"/>
+<rect x="-0.900" y="-0.750" width="1.800" height="1.500" transform="translate(-5.125 71.410) rotate(0.00)" fill="#9b8ecd"/>
+<rect x="-0.900" y="-0.675" width="1.800" height="1.350" transform="translate(5.125 67.830) rotate(0.00)" fill="#9b8ecd"/>
+<rect x="-0.900" y="-0.750" width="1.800" height="1.500" transform="translate(5.125 71.410) rotate(0.00)" fill="#9b8ecd"/>
+<circle cx="-2.750" cy="67.830" r="0.226" fill="#ff3653"/>
+</g>
+<g id="R145"><title>R145 · 5.1k · R0603 · CC1 / GND</title>
+<rect x="-0.435" y="-0.450" width="0.870" height="0.900" transform="translate(0.580 65.620) rotate(0.00)" fill="#c5d0dd"/>
+<rect x="-0.435" y="-0.450" width="0.870" height="0.900" transform="translate(2.180 65.620) rotate(0.00)" fill="#c5d0dd"/>
+</g>
+<g id="R146"><title>R146 · 5.1k · R0603 · CC2 / GND</title>
+<rect x="-0.435" y="-0.450" width="0.870" height="0.900" transform="translate(-0.580 65.620) rotate(180.00)" fill="#c5d0dd"/>
+<rect x="-0.435" y="-0.450" width="0.870" height="0.900" transform="translate(-2.180 65.620) rotate(180.00)" fill="#c5d0dd"/>
+</g>
+<g id="F1"><title>F1 · SF-1206S050M-2 · F1206 · VBUS / 5V</title>
+<rect x="-0.675" y="-0.925" width="1.350" height="1.850" transform="translate(-0.000 63.000) rotate(270.00)" fill="#9b8ecd"/>
+<rect x="-0.675" y="-0.925" width="1.350" height="1.850" transform="translate(0.000 60.000) rotate(270.00)" fill="#9b8ecd"/>
+</g>
+<g id="D145"><title>D145 · SMF5.0A · SOD-123FL · 5V / GND</title>
+<rect x="-0.650" y="-0.800" width="1.300" height="1.600" transform="translate(4.100 60.200) rotate(0.00)" fill="#ff835c"/>
+<rect x="-0.650" y="-0.800" width="1.300" height="1.600" transform="translate(7.600 60.200) rotate(0.00)" fill="#ff835c"/>
+<circle cx="4.100" cy="60.200" r="0.226" fill="#ff3653"/>
+</g>
+<g id="C22"><title>C22 · 1u · C0603 · 5V / GND</title>
+<rect x="-0.435" y="-0.450" width="0.870" height="0.900" transform="translate(2.350 57.800) rotate(0.00)" fill="#98d8d6"/>
+<rect x="-0.435" y="-0.450" width="0.870" height="0.900" transform="translate(3.950 57.800) rotate(0.00)" fill="#98d8d6"/>
+</g>
+<g id="U17"><title>U17 · AP2112K-3.3TRG1 · SOT23-5 · 5V / GND / 5V /  / 3V3</title>
+<rect x="-0.550" y="-0.300" width="1.100" height="0.600" transform="translate(3.400 19.050) rotate(0.00)" fill="#5581ba"/>
+<rect x="-0.550" y="-0.300" width="1.100" height="0.600" transform="translate(3.400 20.000) rotate(0.00)" fill="#5581ba"/>
+<rect x="-0.550" y="-0.300" width="1.100" height="0.600" transform="translate(3.400 20.950) rotate(0.00)" fill="#5581ba"/>
+<rect x="-0.550" y="-0.300" width="1.100" height="0.600" transform="translate(6.000 20.950) rotate(0.00)" fill="#5581ba"/>
+<rect x="-0.550" y="-0.300" width="1.100" height="0.600" transform="translate(6.000 19.050) rotate(0.00)" fill="#5581ba"/>
+<circle cx="3.400" cy="19.050" r="0.144" fill="#ff3653"/>
+</g>
+<g id="C23"><title>C23 · 1u · C0603 · 5V / GND</title>
+<rect x="-0.435" y="-0.450" width="0.870" height="0.900" transform="translate(1.200 18.300) rotate(90.00)" fill="#98d8d6"/>
+<rect x="-0.435" y="-0.450" width="0.870" height="0.900" transform="translate(1.200 19.900) rotate(90.00)" fill="#98d8d6"/>
+</g>
+<g id="C24"><title>C24 · 2.2u · C0603 · 3V3 / GND</title>
+<rect x="-0.435" y="-0.450" width="0.870" height="0.900" transform="translate(8.000 18.300) rotate(90.00)" fill="#98d8d6"/>
+<rect x="-0.435" y="-0.450" width="0.870" height="0.900" transform="translate(8.000 19.900) rotate(90.00)" fill="#98d8d6"/>
+</g>
+<g id="U18"><title>U18 · DS3231SN# · SOIC16W-300mil ·  / 3V3 /  /  / GND / GND / GND / GND / GND / GND / GND / GND / GND / CELL / SDA / SCL</title>
+<rect x="-0.975" y="-0.315" width="1.950" height="0.630" transform="translate(-18.700 -9.445) rotate(0.00)" fill="#5581ba"/>
+<rect x="-0.975" y="-0.315" width="1.950" height="0.630" transform="translate(-18.700 -8.175) rotate(0.00)" fill="#5581ba"/>
+<rect x="-0.975" y="-0.315" width="1.950" height="0.630" transform="translate(-18.700 -6.905) rotate(0.00)" fill="#5581ba"/>
+<rect x="-0.975" y="-0.315" width="1.950" height="0.630" transform="translate(-18.700 -5.635) rotate(0.00)" fill="#5581ba"/>
+<rect x="-0.975" y="-0.315" width="1.950" height="0.630" transform="translate(-18.700 -4.365) rotate(0.00)" fill="#5581ba"/>
+<rect x="-0.975" y="-0.315" width="1.950" height="0.630" transform="translate(-18.700 -3.095) rotate(0.00)" fill="#5581ba"/>
+<rect x="-0.975" y="-0.315" width="1.950" height="0.630" transform="translate(-18.700 -1.825) rotate(0.00)" fill="#5581ba"/>
+<rect x="-0.975" y="-0.315" width="1.950" height="0.630" transform="translate(-18.700 -0.555) rotate(0.00)" fill="#5581ba"/>
+<rect x="-0.975" y="-0.315" width="1.950" height="0.630" transform="translate(-9.300 -0.555) rotate(0.00)" fill="#5581ba"/>
+<rect x="-0.975" y="-0.315" width="1.950" height="0.630" transform="translate(-9.300 -1.825) rotate(0.00)" fill="#5581ba"/>
+<rect x="-0.975" y="-0.315" width="1.950" height="0.630" transform="translate(-9.300 -3.095) rotate(0.00)" fill="#5581ba"/>
+<rect x="-0.975" y="-0.315" width="1.950" height="0.630" transform="translate(-9.300 -4.365) rotate(0.00)" fill="#5581ba"/>
+<rect x="-0.975" y="-0.315" width="1.950" height="0.630" transform="translate(-9.300 -5.635) rotate(0.00)" fill="#5581ba"/>
+<rect x="-0.975" y="-0.315" width="1.950" height="0.630" transform="translate(-9.300 -6.905) rotate(0.00)" fill="#5581ba"/>
+<rect x="-0.975" y="-0.315" width="1.950" height="0.630" transform="translate(-9.300 -8.175) rotate(0.00)" fill="#5581ba"/>
+<rect x="-0.975" y="-0.315" width="1.950" height="0.630" transform="translate(-9.300 -9.445) rotate(0.00)" fill="#5581ba"/>
+<circle cx="-18.700" cy="-9.445" r="0.144" fill="#ff3653"/>
+</g>
+<g id="C25"><title>C25 · 100n · C0603 · 3V3 / GND</title>
+<rect x="-0.435" y="-0.450" width="0.870" height="0.900" transform="translate(-21.500 -9.100) rotate(90.00)" fill="#98d8d6"/>
+<rect x="-0.435" y="-0.450" width="0.870" height="0.900" transform="translate(-21.500 -7.500) rotate(90.00)" fill="#98d8d6"/>
+</g>
+<g id="BT1"><title>BT1 · Keystone 3000 · KEYSTONE-3000 · CELL / GND / CELL</title>
+<rect x="-1.750" y="-1.650" width="3.500" height="3.300" transform="translate(-20.900 16.000) rotate(0.00)" fill="#9b8ecd"/>
+<circle cx="-13.000" cy="16.000" r="5.1" fill="#66869c"/>
+<rect x="-1.750" y="-1.650" width="3.500" height="3.300" transform="translate(-5.100 16.000) rotate(0.00)" fill="#9b8ecd"/>
+</g>
+<g id="R147"><title>R147 · 4.7k · R0603 · 3V3 / SCL</title>
+<rect x="-0.435" y="-0.450" width="0.870" height="0.900" transform="translate(-6.750 -10.300) rotate(90.00)" fill="#c5d0dd"/>
+<rect x="-0.435" y="-0.450" width="0.870" height="0.900" transform="translate(-6.750 -8.700) rotate(90.00)" fill="#c5d0dd"/>
+</g>
+<g id="R148"><title>R148 · 4.7k · R0603 · 3V3 / SDA</title>
+<rect x="-0.435" y="-0.450" width="0.870" height="0.900" transform="translate(-4.450 -10.300) rotate(90.00)" fill="#c5d0dd"/>
+<rect x="-0.435" y="-0.450" width="0.870" height="0.900" transform="translate(-4.450 -8.700) rotate(90.00)" fill="#c5d0dd"/>
+</g>
+<g id="SW1"><title>SW1 · B3U-1000P · B3U-1000P · MODE / GND</title>
+<rect x="-0.400" y="-0.850" width="0.800" height="1.700" transform="translate(13.700 -21.000) rotate(0.00)" fill="#9b8ecd"/>
+<rect x="-0.400" y="-0.850" width="0.800" height="1.700" transform="translate(10.300 -21.000) rotate(0.00)" fill="#9b8ecd"/>
+</g>
+<g id="R149"><title>R149 · 10k · R0603 · MODE / 3V3</title>
+<rect x="-0.435" y="-0.450" width="0.870" height="0.900" transform="translate(13.200 -17.700) rotate(0.00)" fill="#c5d0dd"/>
+<rect x="-0.435" y="-0.450" width="0.870" height="0.900" transform="translate(14.800 -17.700) rotate(0.00)" fill="#c5d0dd"/>
+</g>
+<g id="SW2"><title>SW2 · B3U-1000P · B3U-1000P · HOUR / GND</title>
+<rect x="-0.400" y="-0.850" width="0.800" height="1.700" transform="translate(1.700 -21.000) rotate(0.00)" fill="#9b8ecd"/>
+<rect x="-0.400" y="-0.850" width="0.800" height="1.700" transform="translate(-1.700 -21.000) rotate(0.00)" fill="#9b8ecd"/>
+</g>
+<g id="R150"><title>R150 · 10k · R0603 · HOUR / 3V3</title>
+<rect x="-0.435" y="-0.450" width="0.870" height="0.900" transform="translate(1.200 -17.700) rotate(0.00)" fill="#c5d0dd"/>
+<rect x="-0.435" y="-0.450" width="0.870" height="0.900" transform="translate(2.800 -17.700) rotate(0.00)" fill="#c5d0dd"/>
+</g>
+<g id="SW3"><title>SW3 · B3U-1000P · B3U-1000P · MIN / GND</title>
+<rect x="-0.400" y="-0.850" width="0.800" height="1.700" transform="translate(-10.300 -21.000) rotate(0.00)" fill="#9b8ecd"/>
+<rect x="-0.400" y="-0.850" width="0.800" height="1.700" transform="translate(-13.700 -21.000) rotate(0.00)" fill="#9b8ecd"/>
+</g>
+<g id="R151"><title>R151 · 10k · R0603 · MIN / 3V3</title>
+<rect x="-0.435" y="-0.450" width="0.870" height="0.900" transform="translate(-10.800 -17.700) rotate(0.00)" fill="#c5d0dd"/>
+<rect x="-0.435" y="-0.450" width="0.870" height="0.900" transform="translate(-9.200 -17.700) rotate(0.00)" fill="#c5d0dd"/>
+</g>
+<g id="Q1"><title>Q1 · 2N7002 · SOT23 · ON / GND / BLANK</title>
+<rect x="-0.600" y="-0.325" width="1.200" height="0.650" transform="translate(9.950 12.050) rotate(0.00)" fill="#9b8ecd"/>
+<rect x="-0.600" y="-0.325" width="1.200" height="0.650" transform="translate(9.950 13.950) rotate(0.00)" fill="#9b8ecd"/>
+<rect x="-0.600" y="-0.325" width="1.200" height="0.650" transform="translate(12.050 13.000) rotate(0.00)" fill="#9b8ecd"/>
+<circle cx="9.950" cy="12.050" r="0.226" fill="#ff3653"/>
+</g>
+<g id="R152"><title>R152 · 47k · R0603 · ON / GND</title>
+<rect x="-0.435" y="-0.450" width="0.870" height="0.900" transform="translate(7.400 12.200) rotate(90.00)" fill="#c5d0dd"/>
+<rect x="-0.435" y="-0.450" width="0.870" height="0.900" transform="translate(7.400 13.800) rotate(90.00)" fill="#c5d0dd"/>
+</g>
+<g id="R153"><title>R153 · 10k · R0603 · BLANK / 5V</title>
+<rect x="-0.435" y="-0.450" width="0.870" height="0.900" transform="translate(14.250 13.900) rotate(90.00)" fill="#c5d0dd"/>
+<rect x="-0.435" y="-0.450" width="0.870" height="0.900" transform="translate(14.250 15.500) rotate(90.00)" fill="#c5d0dd"/>
+</g>
+<g id="R154"><title>R154 · 68R · R0603 · SCK / CLK</title>
+<rect x="-0.435" y="-0.450" width="0.870" height="0.900" transform="translate(4.200 6.000) rotate(0.00)" fill="#c5d0dd"/>
+<rect x="-0.435" y="-0.450" width="0.870" height="0.900" transform="translate(5.800 6.000) rotate(0.00)" fill="#c5d0dd"/>
+</g>
+<g id="R155"><title>R155 · 68R · R0603 · RCK / LAT</title>
+<rect x="-0.435" y="-0.450" width="0.870" height="0.900" transform="translate(5.600 -7.000) rotate(0.00)" fill="#c5d0dd"/>
+<rect x="-0.435" y="-0.450" width="0.870" height="0.900" transform="translate(7.200 -7.000) rotate(0.00)" fill="#c5d0dd"/>
+</g>
+<g id="R156"><title>R156 · 68R · R0603 · SER / SD01</title>
+<rect x="-0.435" y="-0.450" width="0.870" height="0.900" transform="translate(9.200 -4.000) rotate(0.00)" fill="#c5d0dd"/>
+<rect x="-0.435" y="-0.450" width="0.870" height="0.900" transform="translate(10.800 -4.000) rotate(0.00)" fill="#c5d0dd"/>
+</g>
+<g id="R157"><title>R157 · 10k · R0603 · SCK / GND</title>
+<rect x="-0.435" y="-0.450" width="0.870" height="0.900" transform="translate(1.500 8.000) rotate(0.00)" fill="#c5d0dd"/>
+<rect x="-0.435" y="-0.450" width="0.870" height="0.900" transform="translate(3.100 8.000) rotate(0.00)" fill="#c5d0dd"/>
+</g>
+<g id="R158"><title>R158 · 10k · R0603 · RCK / GND</title>
+<rect x="-0.435" y="-0.450" width="0.870" height="0.900" transform="translate(7.200 -9.000) rotate(0.00)" fill="#c5d0dd"/>
+<rect x="-0.435" y="-0.450" width="0.870" height="0.900" transform="translate(8.800 -9.000) rotate(0.00)" fill="#c5d0dd"/>
+</g>
+<g id="R159"><title>R159 · 10k · R0603 · SER / GND</title>
+<rect x="-0.435" y="-0.450" width="0.870" height="0.900" transform="translate(13.200 -5.000) rotate(0.00)" fill="#c5d0dd"/>
+<rect x="-0.435" y="-0.450" width="0.870" height="0.900" transform="translate(14.800 -5.000) rotate(0.00)" fill="#c5d0dd"/>
+</g>
+<rect x="12.312" y="5.441" width="1.376" height="1.118" rx=".07" fill="#071520" stroke="#9b8ecd" stroke-width=".04"/><text text-anchor="middle" transform="scale(0.01)" x="1300.00" y="629.24" font-size="86" font-weight="bold" fill="#9b8ecd">J1</text>
+<rect x="-0.688" y="69.231" width="1.376" height="1.118" rx=".07" fill="#071520" stroke="#9b8ecd" stroke-width=".04"/><text text-anchor="middle" transform="scale(0.01)" x="0.00" y="7008.24" font-size="86" font-weight="bold" fill="#9b8ecd">J2</text>
+<rect x="0.694" y="65.308" width="1.373" height="0.624" rx=".07" fill="#071520" stroke="#c5d0dd" stroke-width=".04"/><text text-anchor="middle" transform="scale(0.01)" x="138.00" y="6578.32" font-size="48" font-weight="bold" fill="#c5d0dd">R145</text>
+<rect x="-2.066" y="65.308" width="1.373" height="0.624" rx=".07" fill="#071520" stroke="#c5d0dd" stroke-width=".04"/><text text-anchor="middle" transform="scale(0.01)" x="-138.00" y="6578.32" font-size="48" font-weight="bold" fill="#c5d0dd">R146</text>
+<rect x="-0.464" y="61.123" width="0.928" height="0.754" rx=".07" fill="#071520" stroke="#9b8ecd" stroke-width=".04"/><text text-anchor="middle" transform="scale(0.01)" x="0.00" y="6169.72" font-size="58" font-weight="bold" fill="#9b8ecd">F1</text>
+<rect x="5.164" y="59.888" width="1.373" height="0.624" rx=".07" fill="#071520" stroke="#ff835c" stroke-width=".04"/><text text-anchor="middle" transform="scale(0.01)" x="585.00" y="6036.32" font-size="48" font-weight="bold" fill="#ff835c">D145</text>
+<rect x="2.503" y="57.423" width="1.293" height="0.754" rx=".07" fill="#071520" stroke="#98d8d6" stroke-width=".04"/><text text-anchor="middle" transform="scale(0.01)" x="315.00" y="5799.72" font-size="58" font-weight="bold" fill="#98d8d6">C22</text>
+<rect x="4.087" y="19.642" width="1.227" height="0.715" rx=".07" fill="#071520" stroke="#5581ba" stroke-width=".04"/><text text-anchor="middle" transform="scale(0.01)" x="470.00" y="2018.70" font-size="55" font-weight="bold" fill="#5581ba">U17</text>
+<rect x="0.553" y="18.723" width="1.293" height="0.754" rx=".07" fill="#071520" stroke="#98d8d6" stroke-width=".04"/><text text-anchor="middle" transform="scale(0.01)" x="120.00" y="1929.72" font-size="58" font-weight="bold" fill="#98d8d6">C23</text>
+<rect x="7.353" y="18.723" width="1.293" height="0.754" rx=".07" fill="#071520" stroke="#98d8d6" stroke-width=".04"/><text text-anchor="middle" transform="scale(0.01)" x="800.00" y="1929.72" font-size="58" font-weight="bold" fill="#98d8d6">C24</text>
+<rect x="-15.360" y="-5.793" width="2.721" height="1.586" rx=".07" fill="#071520" stroke="#5581ba" stroke-width=".04"/><text text-anchor="middle" transform="scale(0.01)" x="-1400.00" y="-458.52" font-size="122" font-weight="bold" fill="#5581ba">U18</text>
+<rect x="-22.147" y="-8.677" width="1.293" height="0.754" rx=".07" fill="#071520" stroke="#98d8d6" stroke-width=".04"/><text text-anchor="middle" transform="scale(0.01)" x="-2150.00" y="-810.28" font-size="58" font-weight="bold" fill="#98d8d6">C25</text>
+<rect x="-13.959" y="15.441" width="1.918" height="1.118" rx=".07" fill="#071520" stroke="#9b8ecd" stroke-width=".04"/><text text-anchor="middle" transform="scale(0.01)" x="-1300.00" y="1629.24" font-size="86" font-weight="bold" fill="#9b8ecd">BT1</text>
+<rect x="-7.436" y="-9.812" width="1.373" height="0.624" rx=".07" fill="#071520" stroke="#c5d0dd" stroke-width=".04"/><text text-anchor="middle" transform="scale(0.01)" x="-675.00" y="-933.68" font-size="48" font-weight="bold" fill="#c5d0dd">R147</text>
+<rect x="-5.136" y="-9.812" width="1.373" height="0.624" rx=".07" fill="#071520" stroke="#c5d0dd" stroke-width=".04"/><text text-anchor="middle" transform="scale(0.01)" x="-445.00" y="-933.68" font-size="48" font-weight="bold" fill="#c5d0dd">R148</text>
+<rect x="11.041" y="-21.559" width="1.918" height="1.118" rx=".07" fill="#071520" stroke="#9b8ecd" stroke-width=".04"/><text text-anchor="middle" transform="scale(0.01)" x="1200.00" y="-2070.76" font-size="86" font-weight="bold" fill="#9b8ecd">SW1</text>
+<rect x="13.314" y="-18.012" width="1.373" height="0.624" rx=".07" fill="#071520" stroke="#c5d0dd" stroke-width=".04"/><text text-anchor="middle" transform="scale(0.01)" x="1400.00" y="-1753.68" font-size="48" font-weight="bold" fill="#c5d0dd">R149</text>
+<rect x="-0.959" y="-21.559" width="1.918" height="1.118" rx=".07" fill="#071520" stroke="#9b8ecd" stroke-width=".04"/><text text-anchor="middle" transform="scale(0.01)" x="0.00" y="-2070.76" font-size="86" font-weight="bold" fill="#9b8ecd">SW2</text>
+<rect x="1.314" y="-18.012" width="1.373" height="0.624" rx=".07" fill="#071520" stroke="#c5d0dd" stroke-width=".04"/><text text-anchor="middle" transform="scale(0.01)" x="200.00" y="-1753.68" font-size="48" font-weight="bold" fill="#c5d0dd">R150</text>
+<rect x="-12.959" y="-21.559" width="1.918" height="1.118" rx=".07" fill="#071520" stroke="#9b8ecd" stroke-width=".04"/><text text-anchor="middle" transform="scale(0.01)" x="-1200.00" y="-2070.76" font-size="86" font-weight="bold" fill="#9b8ecd">SW3</text>
+<rect x="-10.686" y="-18.012" width="1.373" height="0.624" rx=".07" fill="#071520" stroke="#c5d0dd" stroke-width=".04"/><text text-anchor="middle" transform="scale(0.01)" x="-1000.00" y="-1753.68" font-size="48" font-weight="bold" fill="#c5d0dd">R151</text>
+<rect x="10.560" y="12.643" width="0.880" height="0.715" rx=".07" fill="#071520" stroke="#9b8ecd" stroke-width=".04"/><text text-anchor="middle" transform="scale(0.01)" x="1100.00" y="1318.70" font-size="55" font-weight="bold" fill="#9b8ecd">Q1</text>
+<rect x="6.714" y="12.688" width="1.373" height="0.624" rx=".07" fill="#071520" stroke="#c5d0dd" stroke-width=".04"/><text text-anchor="middle" transform="scale(0.01)" x="740.00" y="1316.32" font-size="48" font-weight="bold" fill="#c5d0dd">R152</text>
+<rect x="13.564" y="14.388" width="1.373" height="0.624" rx=".07" fill="#071520" stroke="#c5d0dd" stroke-width=".04"/><text text-anchor="middle" transform="scale(0.01)" x="1425.00" y="1486.32" font-size="48" font-weight="bold" fill="#c5d0dd">R153</text>
+<rect x="4.314" y="5.688" width="1.373" height="0.624" rx=".07" fill="#071520" stroke="#c5d0dd" stroke-width=".04"/><text text-anchor="middle" transform="scale(0.01)" x="500.00" y="616.32" font-size="48" font-weight="bold" fill="#c5d0dd">R154</text>
+<rect x="5.714" y="-7.312" width="1.373" height="0.624" rx=".07" fill="#071520" stroke="#c5d0dd" stroke-width=".04"/><text text-anchor="middle" transform="scale(0.01)" x="640.00" y="-683.68" font-size="48" font-weight="bold" fill="#c5d0dd">R155</text>
+<rect x="9.314" y="-4.312" width="1.373" height="0.624" rx=".07" fill="#071520" stroke="#c5d0dd" stroke-width=".04"/><text text-anchor="middle" transform="scale(0.01)" x="1000.00" y="-383.68" font-size="48" font-weight="bold" fill="#c5d0dd">R156</text>
+<rect x="1.614" y="7.688" width="1.373" height="0.624" rx=".07" fill="#071520" stroke="#c5d0dd" stroke-width=".04"/><text text-anchor="middle" transform="scale(0.01)" x="230.00" y="816.32" font-size="48" font-weight="bold" fill="#c5d0dd">R157</text>
+<rect x="7.314" y="-9.312" width="1.373" height="0.624" rx=".07" fill="#071520" stroke="#c5d0dd" stroke-width=".04"/><text text-anchor="middle" transform="scale(0.01)" x="800.00" y="-883.68" font-size="48" font-weight="bold" fill="#c5d0dd">R158</text>
+<rect x="13.314" y="-5.312" width="1.373" height="0.624" rx=".07" fill="#071520" stroke="#c5d0dd" stroke-width=".04"/><text text-anchor="middle" transform="scale(0.01)" x="1400.00" y="-483.68" font-size="48" font-weight="bold" fill="#c5d0dd">R159</text>
+<text text-anchor="middle" transform="scale(0.01)" x="0.00" y="7859.84" font-size="176" font-weight="bold" fill="#ffbb9c">红点标出 D / U / Q / J 的 1 脚     ·     LED 与 D145 的 1 脚为阴极</text>
+<text text-anchor="middle" transform="scale(0.01)" x="0.00" y="8314.40" font-size="160" font-weight="bold" fill="#b7d2df">J1 不贴元件。VT 接目标电压参考，G 接地。BT1 中心负极不印锡膏。</text></svg>
