@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="394" viewBox="0 0 1080 394" role="img" aria-labelledby="title desc">
+  <title id="title">Astra Orbit Clock · MODE</title>
+  <desc id="desc">The first two dials loop through 20:26. Time lights three LEDs. Trail adds the previous minute and four previous seconds. In Orbit, the outer ring runs backwards.</desc>
+  <style>
+    text { font-family: "Segoe UI", Arial, sans-serif; text-anchor: middle }
+    .labels { font-size: 22px; font-weight: 600; letter-spacing: 4px; fill: #f2e5ce }
+    .count { font-size: 26px; font-weight: 600; fill: #fff7e8 }
+    .unit { font-size: 12px; letter-spacing: 2px; fill: #b3c5df }
+    @keyframes forward { from {transform:rotate(0deg)} to {transform:rotate(360deg)} }
+    @keyframes reverse { from {transform:rotate(0deg)} to {transform:rotate(-360deg)} }
+    /* Same increments as render() in clock.c. An SVG without animation shows 20:26:11. */
+    @media (prefers-reduced-motion: no-preference) {
+      .seconds { animation:forward 60s steps(60,end) -11s infinite }
+      .inner { animation:forward 3600ms steps(24,end) infinite }
+      .middle { animation:forward 3900ms steps(60,end) infinite }
+      .outer { animation:reverse 2400ms steps(60,end) infinite }
+    }
+  </style>
+  <defs>
+    <radialGradient id="night" cx="50%" cy="0%" r="90%">
+      <stop stop-color="#172b4a"/><stop offset="1" stop-color="#070c18"/>
+    </radialGradient>
+    <radialGradient id="face">
+      <stop stop-color="#152039"/><stop offset=".8" stop-color="#0b1325"/><stop offset="1" stop-color="#10192b"/>
+    </radialGradient>
+    <g id="marks">
+      <path d="M0-141v6M35-131l-1 3M68-118l-2 3" fill="none" stroke="#bea172" stroke-width="2"/>
+    </g>
+    <g id="quarter">
+      <use xlink:href="#marks"/><use xlink:href="#marks" transform="rotate(45)"/>
+    </g>
+    <g id="dial">
+      <circle r="144" fill="url(#face)" stroke="#917853"/>
+      <use xlink:href="#quarter"/><use xlink:href="#quarter" transform="rotate(90)"/>
+      <use xlink:href="#quarter" transform="rotate(180)"/><use xlink:href="#quarter" transform="rotate(270)"/>
+      <!-- Diode radii on Rev B are 36, 62 and 70 mm. Dashes have round caps. -->
+      <g fill="none" stroke-width="5.1" stroke-linecap="round">
+        <circle r="64.8" stroke="#796042" stroke-dasharray=".01 16.9546"/>
+        <circle r="111.6" stroke="#365885" stroke-dasharray=".01 11.6767" transform="rotate(3)"/>
+        <circle r="126" stroke="#285755" stroke-dasharray=".01 13.18469" transform="rotate(3)"/>
+      </g>
+      <g fill="none" stroke="#34455e">
+        <circle r="86"/><circle r="92" stroke-dasharray="1 5.0214"/><circle r="46"/>
+      </g>
+      <path d="M0-98l2 10 7 2-7 2-2 10-2-10-7-2 7-2zM0 81l4 5-4 5-4-5zM-86-3l3 3-3 3-3-3zM86-3l3 3-3 3-3-3z" fill="#e4c38b"/>
+    </g>
+    <g id="led">
+      <circle r="19" opacity=".08"/><circle r="12.5" opacity=".19"/><circle r="6.8"/><circle r="3" fill="#ffffef"/>
+    </g>
+    <g id="h" fill="#ffb135"><use xlink:href="#led" y="-64.8"/></g>
+    <g id="m" fill="#49aeff"><use xlink:href="#led" y="-111.6" transform="rotate(3)"/></g>
+    <g id="s" fill="#3af5bd"><use xlink:href="#led" y="-126" transform="rotate(3)"/></g>
+    <g id="time">
+      <use xlink:href="#dial"/>
+      <use xlink:href="#h" transform="rotate(300)"/>
+      <use xlink:href="#m" transform="rotate(156)"/>
+    </g>
+  </defs>
+  <rect width="1080" height="394" rx="22" fill="url(#night)"/>
+  <g stroke="#344660" fill="none"><path d="M360 58v113m0 32v133M720 58v113m0 32v133"/></g>
+  <path fill="#bda273" d="M360 178l3 9-3 9-3-9zM720 178l3 9-3 9-3-9z"/>
+  <g transform="translate(180 176)">
+    <use xlink:href="#time"/>
+    <g class="seconds" transform="rotate(66)"><use xlink:href="#s"/></g>
+    <text class="count" y="3">3</text><text class="unit" y="23">LEDs</text>
+    <text class="labels" y="188">TIME</text>
+  </g>
+  <g transform="translate(540 176)">
+    <use xlink:href="#time"/>
+    <use xlink:href="#m" transform="rotate(150)"/>
+    <g class="seconds" transform="rotate(66)">
+      <use xlink:href="#s"/><use xlink:href="#s" transform="rotate(-6)"/>
+      <use xlink:href="#s" transform="rotate(-12)"/><use xlink:href="#s" transform="rotate(-18)"/>
+      <use xlink:href="#s" transform="rotate(-24)"/>
+    </g>
+    <text class="count" y="3">8</text><text class="unit" y="23">LEDs</text>
+    <text class="labels" y="188">TRAIL</text>
+  </g>
+  <g transform="translate(900 176)">
+    <use xlink:href="#dial"/>
+    <g class="inner">
+      <use xlink:href="#h"/><use xlink:href="#h" transform="rotate(90)"/>
+      <use xlink:href="#h" transform="rotate(180)"/><use xlink:href="#h" transform="rotate(270)"/>
+    </g>
+    <g class="middle">
+      <use xlink:href="#m"/><use xlink:href="#m" transform="rotate(90)"/>
+      <use xlink:href="#m" transform="rotate(180)"/><use xlink:href="#m" transform="rotate(270)"/>
+    </g>
+    <g class="outer">
+      <use xlink:href="#s" transform="rotate(-6)"/><use xlink:href="#s" transform="rotate(84)"/>
+      <use xlink:href="#s" transform="rotate(174)"/><use xlink:href="#s" transform="rotate(264)"/>
+    </g>
+    <text class="count" y="3">12</text><text class="unit" y="23">LEDs</text>
+    <text class="labels" y="188">ORBIT</text>
+  </g>
+</svg>
